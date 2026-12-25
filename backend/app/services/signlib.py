@@ -29,7 +29,10 @@ def _words(text: str) -> list[str]:
 @lru_cache
 def references() -> dict[str, dict]:
     """One real clip per sign: the medoid (most typical recording) of that class."""
-    data = ds.load()
+    try:
+        data = ds.load()
+    except FileNotFoundError:
+        return {}
     out = {}
     for k, label in enumerate(data["labels"]):
         idx = np.flatnonzero(data["y"] == k)
