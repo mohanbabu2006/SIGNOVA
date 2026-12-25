@@ -1,4 +1,4 @@
-FROM node:22-slim AS web
+﻿FROM node:22-slim AS web
 WORKDIR /w
 COPY frontend/package*.json ./
 RUN npm ci --no-audit --no-fund
@@ -15,4 +15,4 @@ COPY --from=web /w/dist frontend/dist
 RUN useradd -m signova && mkdir data && chown signova data
 USER signova
 EXPOSE 8000
-CMD ["sh", "-c", "python -m uvicorn app.main:app --app-dir backend --host 0.0.0.0 --port ${PORT:-8000}"]0", "--port", "8000"]
+CMD ["sh", "-c", "exec python -m uvicorn app.main:app --app-dir backend --host 0.0.0.0 --port ${PORT:-8000}"]
