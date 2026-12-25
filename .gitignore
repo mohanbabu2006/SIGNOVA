@@ -1,0 +1,36 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+data/
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend_backup/
+v0_frontend_reference/
+
+# Datasets
+ai/datasets/raw/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# TypeScript build files
+*.tsbuildinfo
+ai/datasets/greetings/greetings9.npz
+
+ai/saved_models/greetings9/model.onnx
+ai/saved_models/greetings9/model.pt

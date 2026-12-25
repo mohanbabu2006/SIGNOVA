@@ -1,0 +1,10 @@
+{
+ "source": "github.com/aJoshiG/isl-recognition@fe5f45ede321d6c9825e8bbb1e026fde13cd3f2c (README.md and experiments/)",
+ "note": "Figures reported by the model's author. SIGNOVA has NOT reproduced them (the INCLUDE videos were not available).",
+ "unseen_signer_top1": 0.795,
+ "unseen_signer_protocol": "Same training recipe, 5-fold cross-validation grouped by signer, 4,276 clips. The shipped weights were then trained on all signers and have no test set of their own.",
+ "sliding_window_known_signs_detected": 0.764,
+ "sliding_window_transition_windows_answered": 0.121,
+ "unknown_signs_still_answered_approx": 0.71,
+ "official_split_note": "Scores near 97% on INCLUDE's official split are inflated because the same signers are in train and test."
+}

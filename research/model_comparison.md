@@ -1,0 +1,2 @@
+# Model comparison
+Full table, per-signer breakdown and caveats: [docs/results.md](../docs/results.md). Summary (9 greetings, leave-one-signer-out, 3 seeds): TCN 95.8% · BiGRU 93.3% · Transformer 91.9% · logistic regression 71.6%. Not evaluated: LSTM, CNN on RGB (no video), seq2seq translation (no sentence data). The 262-sign Transformer/BiGRU comparison is the third-party author's (≈75% vs 74% on unseen signers, difference not significant by their test).
